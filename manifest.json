@@ -113,8 +113,8 @@
     },
     {
       "path": "config/iris.properties",
-      "sha1": "0f18124b0dafc5261667d271758d3fb064342c7e",
-      "size": 304
+      "sha1": "1c6048f940b4f2e7e1354730f3e02260b1d43737",
+      "size": 288
     },
     {
       "path": "config/iteminteractions-client.toml",
@@ -465,6 +465,11 @@
       "path": "shaderpacks/Nostalgia_v5.1.zip",
       "sha1": "c93900007773ce0314539461e26aa8faadf4aec9",
       "size": 1842205
+    },
+    {
+      "path": "shaderpacks/PrincessToon.zip",
+      "sha1": "ff15bb068558ceefb6596ad56f073124516d695e",
+      "size": 237464
     }
   ]
 }
