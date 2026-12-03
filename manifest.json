@@ -383,8 +383,13 @@
     },
     {
       "path": "mods/princessaio-1.0.0-obf.jar",
-      "sha1": "0c725d72fe546ad034aefae9a31506af1b4b2fc4",
-      "size": 101616675
+      "sha1": "3a0cda3424856d24399f372b5952bea1bd79abf6",
+      "size": 33134054
+    },
+    {
+      "path": "mods/princessaio-assets-1.0.0.jar",
+      "sha1": "6f790f06b03786cdf70ba6900624f502b27714cd",
+      "size": 68888900
     },
     {
       "path": "mods/princessmotion-1.0.0.jar",
