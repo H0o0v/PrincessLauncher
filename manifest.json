@@ -197,36 +197,6 @@
       "size": 6501
     },
     {
-      "path": "config/voicechat/category-volumes.properties",
-      "sha1": "c9f8fd05a81e609071657f5c4c27d5cd377c5b12",
-      "size": 46
-    },
-    {
-      "path": "config/voicechat/player-volumes.properties",
-      "sha1": "c77eeb6fb16c2844e9bbcf19667d30c9401212d5",
-      "size": 44
-    },
-    {
-      "path": "config/voicechat/translations.properties",
-      "sha1": "383e00e7dd0d5f00daa2ffcfd24c939d255dc7e3",
-      "size": 1182
-    },
-    {
-      "path": "config/voicechat/username-cache.json",
-      "sha1": "bf21a9e8fbc5a3846fb05b4fa0859e0917b2202f",
-      "size": 2
-    },
-    {
-      "path": "config/voicechat/voicechat-client.properties",
-      "sha1": "005aa71bccb9a9d2717b8ec7ffad36e8ddc1476a",
-      "size": 4899
-    },
-    {
-      "path": "config/voicechat/voicechat-server.properties",
-      "sha1": "cf23056ff63a574ebd9ed157db72ced6de6b79e1",
-      "size": 2442
-    },
-    {
       "path": "config/xaero/lib/client.cfg",
       "sha1": "45cccfb3eb8a7a784bd4c29539e5558445f90bcf",
       "size": 26
@@ -383,8 +353,8 @@
     },
     {
       "path": "mods/princessaio-1.0.0-obf.jar",
-      "sha1": "5168923abbb5c761e2ae29f275fa0e3913301684",
-      "size": 33143647
+      "sha1": "1eb030e24e8333f90e55e3819559f4ca7f459cbd",
+      "size": 33159724
     },
     {
       "path": "mods/princessaio-assets-1.0.0.jar",
@@ -425,11 +395,6 @@
       "path": "mods/undergroundworlds-neoforge-21.1.0.jar",
       "sha1": "6c4952a3b76d722ee5d3ea6f97389c2315200bc6",
       "size": 621515
-    },
-    {
-      "path": "mods/voicechat-neoforge-1.21.1-2.6.10.jar",
-      "sha1": "29bc482100e09248a252fe6dd113b5744521e904",
-      "size": 4890349
     },
     {
       "path": "mods/xaerominimap-neoforge-1.21.1-26.5.0.jar",
