@@ -24,431 +24,517 @@
     {
       "path": "config/accessories.json5",
       "sha1": "dd0b30eec8a3de68c1b9141ec062a6b1c4bc767c",
+      "sha256": "ff022e02369fe7d87db4eda00e38ea723e9867b200cb2f56bc25cec5db1d58c7",
       "size": 919
     },
     {
       "path": "config/aether-client.toml",
       "sha1": "ef032d97af827adab1379be6c4b06952c430bc09",
+      "sha256": "1eb44b8a4ebc37ceee3bcf09a55f0a4757328df30c8be3eacab5162709be54c9",
       "size": 3611
     },
     {
       "path": "config/aether-common.toml",
       "sha1": "f8d4511c82fcbb718928ad4066b61a24ee7fe718",
+      "sha256": "87cff44fd6dcadcbe15ed346faba65afe90a4a0b948e4758a805753ae2475340",
       "size": 1402
     },
     {
       "path": "config/aether-server.toml",
       "sha1": "0819fe0d5d74fc19e8f7b0e27d4f8421fc2d14c7",
+      "sha256": "054dabc1c3d2765309fd589127800f61ef04f6368bc5a98b9e4a9efdd35c36ba",
       "size": 3793
     },
     {
       "path": "config/aether-startup.toml",
       "sha1": "4a02328ed24ee0b4c0b2f1069264508d92eef584",
+      "sha256": "7540bee0eb77cd177eb6b550563709ca123b0b9ed77f9198d127340dcc528799",
       "size": 104
     },
     {
       "path": "config/aether/aether_customizations.txt",
       "sha1": "b9f71c03578eef752fe3c401112845574529aef1",
+      "sha256": "113f7dfc56b7b2efdc782e45356c87c47174bb76dc34dcef24ca2ec32c7908e1",
       "size": 84
     },
     {
       "path": "config/aether/sun_altar_whitelist.json",
       "sha1": "97d170e1550eee4afc0af065b78cda302a97674c",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "size": 2
     },
     {
       "path": "config/azurelib.json",
       "sha1": "8d3a7a574d27084e8c09c84aa4256044b6955558",
+      "sha256": "2ddb3f3fe83b47319e939af2f4f6d993806feb62b63a2851f15b66317ba8cfff",
       "size": 30
     },
     {
       "path": "config/cataclysm-client.toml",
       "sha1": "8e561fe4808fc5b428a05abc06f58b10eea636a5",
+      "sha256": "d0d46d14ad1317e3c4a113818f01fa8f8cf40546a882c649992d1a8f43583d7a",
       "size": 477
     },
     {
       "path": "config/cataclysm-common.toml",
       "sha1": "81de0f57da0f80d04b295e73582e71bb144fb919",
+      "sha256": "05c8294776ed3bc49585dbde805fbd764dacfc92eca6eccc10902da4014450f9",
       "size": 30666
     },
     {
       "path": "config/caxton.json",
       "sha1": "616eab4ff9110d3584a1a4f388b772840557ecaf",
+      "sha256": "13889a05a1f77053db3fe7da1c356583dd64020ff59eb7a284298df985c98130",
       "size": 180
     },
     {
       "path": "config/cumulus_menus-client.toml",
       "sha1": "c968c54265e8db5ac0498566f535ae01603d011f",
+      "sha256": "e7d3bcb15179eb4e3e46da5483d61dd7a5222abfeaa9cecdc84da5dccc4331fa",
       "size": 749
     },
     {
       "path": "config/curios-client.toml",
       "sha1": "7e66e02fbf04b28e7de60c4e675d2b5168be5ec6",
+      "sha256": "8af475d222d452c40b548db89c8956f3e4d1e2aaf729464e3065f029936b3e0d",
       "size": 766
     },
     {
       "path": "config/curios-common.toml",
       "sha1": "2805359d4ad1ce08ef52cc73f84a96dafdc41024",
+      "sha256": "9f00a6b9904cf63a36c0c72f8346642962d538aaa78b59943b9de60dda82e6d0",
       "size": 159
     },
     {
       "path": "config/curios-server.toml",
       "sha1": "8ccde45d5edd3767324231935fe07ac2318a0eb5",
+      "sha256": "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add",
       "size": 483
     },
     {
       "path": "config/deeperdarker-common.toml",
       "sha1": "24341283bedcbfda0a3c079cf23044d0b2db9c71",
+      "sha256": "216cba34f4b7bb6f75ac414c98bea3ec02765adaa369f3d681c3b01ee62faaf5",
       "size": 854
     },
     {
       "path": "config/fml.toml",
       "sha1": "f941986270fa9a8a64b9fad25fb2b1f61568cd2b",
+      "sha256": "6a5801fd6c2da8b70a21cd0b10b9aaee806917e87d1fc31c67840e7ffe8fc08c",
       "size": 1551
     },
     {
       "path": "config/iris-excluded.json",
       "sha1": "20bd3420b5c911402ac289c154b56ac1dd8f84ba",
+      "sha256": "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb",
       "size": 31
     },
     {
       "path": "config/iris.properties",
       "sha1": "1c6048f940b4f2e7e1354730f3e02260b1d43737",
+      "sha256": "d954c98371d1682f0a90ea91e5720650d2429bd5c29926612cf5c095680540d2",
       "size": 288
     },
     {
       "path": "config/iteminteractions-client.toml",
       "sha1": "7db80eae2de47970b9686c1bae813361a20b528f",
+      "sha256": "4f0a6f90652668b77a29f2629150f67d155ad3a65d7e344046b3494f6cd191a2",
       "size": 2234
     },
     {
       "path": "config/iteminteractions-server.toml",
       "sha1": "bf3be8c6ce037e81aed87907a0515c51a2c04846",
+      "sha256": "36b5a856aa405c89ef00a366ed8d8c5acae1e38fe58ee4788b5e007a32201436",
       "size": 739
     },
     {
       "path": "config/mobs_of_mythology.properties",
       "sha1": "b012550fa3f94484d3f0f5a015666503a35ee853",
+      "sha256": "0f0b145ef1dcc06a31c6daa7e5fa95877927703fbca4ef92d5d3769cd74e6556",
       "size": 2209
     },
     {
       "path": "config/mowziesmobs-client.toml",
       "sha1": "35672ec497330e7ef0143aa9ff5f0daccab3bd92",
+      "sha256": "06947297f3c51ce24601dca44f19e89bc2aac5c0aadc2cb40eb30ade4f2194c5",
       "size": 980
     },
     {
       "path": "config/mowziesmobs-common.toml",
       "sha1": "47b8f982b6888b1759ed6abbce70221588c51c64",
+      "sha256": "d5e74317691aaf86af3a2729c27795f35a06e35e12e5e39c08fdd8331fa9b84a",
       "size": 34648
     },
     {
       "path": "config/neoforge-client.toml",
       "sha1": "b51515abb0c65a891514baffb4c78d2357ecd1ed",
+      "sha256": "d58d93e2c429410d0abf25507d1679f732e1023b03bb52414348efcf5cf3ddb0",
       "size": 578
     },
     {
       "path": "config/neoforge-common.toml",
       "sha1": "6b10e4debbf06a33453f4e0ffb80281ff0752f9f",
+      "sha256": "fe878a2717a145cd890621eac5b3be1e1fd656f7ff9abc6e8d53f670d37474c4",
       "size": 772
     },
     {
       "path": "config/neoforge-server.toml",
       "sha1": "536538f1f29efb49318318113530bd4fd74c235b",
+      "sha256": "b1e3b38d612295f8d9dfa0fbdb538a992b7a1a3b7a766c491b4e9fdf3823396f",
       "size": 1177
     },
     {
       "path": "config/princessaio.json",
       "sha1": "06ac5dcbc0b783d0bbd15d849ae01528fb68a552",
+      "sha256": "6069ef9695178bfe4c7440d101f156ea23969da3aadbcda2a4ac1eb05e56e342",
       "size": 190
     },
     {
       "path": "config/princessmotion-client.toml",
       "sha1": "f51092c69ab0ad207ac44220f5ee78f1a7376eed",
+      "sha256": "57e174262fd93bd13c92355f480be5b93bea5a29a8cb2e06c85b8833886c5f53",
       "size": 439
     },
     {
       "path": "config/sodium-fingerprint.json",
       "sha1": "271b9c974e7f22f8d357b9b17dadcaa4350eb77b",
+      "sha256": "e69e6ee19c6dda0a4edd6a81b9f8f6409c097a76ed1518e2489ce2fc46da875b",
       "size": 427
     },
     {
       "path": "config/sodium-mixins.properties",
       "sha1": "5455463ee999b945c1cff8ae90f2b705e19fb86c",
+      "sha256": "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01",
       "size": 258
     },
     {
       "path": "config/sodium-options.json",
       "sha1": "d765f2ae5a5f66d8959683081dcb56142cf861fa",
+      "sha256": "ef3242a314c4311b64b88ce016acea790d42a35f7c81f0a02934841e64efcda1",
       "size": 761
     },
     {
       "path": "config/twilightforest-client.toml",
       "sha1": "cee8c23776f9d5e15e880e1c6b759397cbd8f1d2",
+      "sha256": "ffc2211914005f7dd791908435e35e305f70eb91a07094740a63a639b2a8489a",
       "size": 1999
     },
     {
       "path": "config/twilightforest-common.toml",
       "sha1": "5fe61b124ca912f0e0a991499a11938a8da9bd44",
+      "sha256": "0d549a05737b751577752292e1dc8affc5dbe0b5f2592ba08e5de2ee5753b6a7",
       "size": 9324
     },
     {
       "path": "config/undergroundworlds-common.toml",
       "sha1": "fcefa013bc5007fd730b2449ea3d5acd39d2bd67",
+      "sha256": "4ff85a56d2cdaee5f43e4d623a53485631e357017fad67100c4ab5bcb9be33ed",
       "size": 6501
     },
     {
       "path": "config/xaero/lib/client.cfg",
       "sha1": "45cccfb3eb8a7a784bd4c29539e5558445f90bcf",
+      "sha256": "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336",
       "size": 26
     },
     {
       "path": "config/xaero/lib/common.cfg",
       "sha1": "8ae8d6ea0330bec2c0db28b109a12443708f1e7b",
+      "sha256": "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2",
       "size": 236
     },
     {
       "path": "config/xaero/lib/profiles/default.cfg",
       "sha1": "253bac0f5181c8db8e488832c46a8d40018650cf",
+      "sha256": "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907",
       "size": 121
     },
     {
       "path": "config/xaero/lib/server_profiles/default.cfg",
       "sha1": "8efdb5a6c4f4f41a36b531d54592321012491fb2",
+      "sha256": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a",
       "size": 75
     },
     {
       "path": "config/xaero/minimap/client.cfg",
       "sha1": "13af59808b65137743704608a462232e3ab5e375",
+      "sha256": "2053af9f78993bd12ccc0663de0abea63a0792386dcc18761dca7c6ce38b6a7c",
       "size": 237
     },
     {
       "path": "config/xaero/minimap/common.cfg",
       "sha1": "de09f45b29b264432b80d34bb0c336bd552fb9ee",
+      "sha256": "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0",
       "size": 147
     },
     {
       "path": "config/xaero/minimap/default_radar_categories_client.json",
       "sha1": "3523d6db6b0543a9de55286e914bc748f7fc68d9",
+      "sha256": "94fc0e69a1754ef80c54e1f3c9193526c620b0ac646f94a4a0f560bcc58826a8",
       "size": 5531
     },
     {
       "path": "config/xaero/minimap/default_radar_categories_server.json",
       "sha1": "c247867b018103357eb4015059fe209cc562de51",
+      "sha256": "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd",
       "size": 4597
     },
     {
       "path": "config/xaero/minimap/profiles/default.cfg",
       "sha1": "71f90e714ca44c4ddaea1a2fec5ff54ca37d8f60",
+      "sha256": "4ffba4ec814acc4fb64193990f2c797dff9d4d4c33813923f1a443fcc4da9e16",
       "size": 3649
     },
     {
       "path": "config/xaero/minimap/profiles/info_display_config/default.cfg.txt",
       "sha1": "2b8d12369471b57bfa6426254b2170bc8e6b3b88",
+      "sha256": "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6",
       "size": 684
     },
     {
       "path": "config/xaero/minimap/server_profiles/default.cfg",
       "sha1": "8efdb5a6c4f4f41a36b531d54592321012491fb2",
+      "sha256": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a",
       "size": 75
     },
     {
       "path": "config/xaerohud.txt",
       "sha1": "8ac60b0520871a204bd0bcd6da40cc95cf8fa7df",
+      "sha256": "6de57f88c55043cfafb952219205e2080da514284c822a277cd9f1ef804f0def",
       "size": 122
     },
     {
       "path": "config/xaerominimap-common.txt.backup0",
       "sha1": "9dfa008f15d138e34b337e8e67122ea0364b67c0",
+      "sha256": "771a844d13ab6c2ff99f14b8fd912d02c55a1a4104361692b740c3e596084f6f",
       "size": 145
     },
     {
       "path": "config/xaeropatreon.txt",
       "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "size": 0
     },
     {
       "path": "mods/3d_placeable_food-2.4.0-neoforge-1.21.1.jar",
       "sha1": "512dd02aa5c4f819e667eb50cec6d6c7114bd0a7",
+      "sha256": "571f4d50f47d58143ba365b6caed5054232cf1a8a9d97ca752d10e85e1b74887",
       "size": 4992416
     },
     {
       "path": "mods/aether-1.21.1-1.5.10-neoforge.jar",
       "sha1": "9fc773525f3572f8719e9720d8642576c155b629",
+      "sha256": "7145fabc5fab385693271514a7358935b1ca2e8d9a0a6625757a012c9768d3b4",
       "size": 40445713
     },
     {
       "path": "mods/architectury-13.0.8-neoforge.jar",
       "sha1": "6ca11d3cc136bf69bb8f4d56982481eb85b5100b",
+      "sha256": "5ec578f814e8cca87aeffa6e424032e78d9ea5ea6b603dd834c2dc13c31141ee",
       "size": 584004
     },
     {
       "path": "mods/azurelib-neo-1.21.1-3.0.2.jar",
       "sha1": "84dab550394c7d801c16f05e375204c8d90932a9",
+      "sha256": "13baaff6dfa33ca0624aad6d8d30099da7a29894ea64cefd550c8d1297e9dc0d",
       "size": 1327051
     },
     {
       "path": "mods/bloodmooncompanion-1.0.0.jar",
       "sha1": "c68e4065f83d69f87d960e6381c02c0b68da9914",
+      "sha256": "4ba125419a9f9275c5c31378a58a453fdeea68adde73388c975c3e457ea9eb88",
       "size": 1941609
     },
     {
       "path": "mods/caxton-0.6.4+1.21.1-NEOFORGE.jar",
       "sha1": "016f6b7b6169935b3c50fe3abd0280497f73a8bb",
+      "sha256": "42566689a6e63c71fe4b61d588dd6b61a8eaa60b830812124bb4aba29cee2304",
       "size": 4708977
     },
     {
       "path": "mods/curios-neoforge-9.5.1+1.21.1.jar",
       "sha1": "418fcd42e3a7844c9bdc71c9b6401fdb3894e0c4",
+      "sha256": "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde",
       "size": 410690
     },
     {
       "path": "mods/deeperdarker-neoforge-1.21-1.3.4.jar",
       "sha1": "e519bed972f9728af38f351c3dcffc1324e883bf",
+      "sha256": "86417e4cd33fe0d80381e3e231feb2e10b35887b67174bb207f76142c53b17e1",
       "size": 17885687
     },
     {
       "path": "mods/EasyShulkerBoxes-v21.1.3-1.21.1-NeoForge.jar",
       "sha1": "9491302950e20bec758f67f13ff21663ecf40986",
+      "sha256": "9976385a5993fd1c5d8b029aad5ac100e67a218c28fc7c9eb0ba59557f860ed8",
       "size": 215920
     },
     {
       "path": "mods/enchanted-vertical-slabs-2.3.2-neoforge-mc1.21.jar",
       "sha1": "bf3cd9feb1b811ccbc7a84a54bf4f74d27d3d5c4",
+      "sha256": "a95ea1fada69627bcc0bacd1e0e1d8f779a38163113686d84895bb7faf07cde5",
       "size": 268358
     },
     {
       "path": "mods/geckolib-neoforge-1.21.1-4.8.3.jar",
       "sha1": "fb0ac6ad63dc5f401c15c66a037c08e9709d1c42",
+      "sha256": "f5bbf6f9f84021ff044e3debba00a0c03c3d3ffab3150bb72c0f92c8b8218a92",
       "size": 622121
     },
     {
       "path": "mods/iris-neoforge-1.8.12+mc1.21.1.jar",
       "sha1": "a3e6355915c7d3b2bc392724795113e51d289378",
+      "sha256": "3e3f94d2d5cdcb8145c4385d521974aa2d8669b2cc212351f70cf06488182e83",
       "size": 2438548
     },
     {
       "path": "mods/L_Ender's Cataclysm 1.21.1-3.22.jar",
       "sha1": "89d87fe77c3ce18d773740fe6ba106a287a008db",
+      "sha256": "527fda109c502b9fc840d00c1a6c28e6c17172e686fcdf7b400c4cce9479fff8",
       "size": 73345885
     },
     {
       "path": "mods/lionfishapi-2.6.jar",
       "sha1": "3d9059ea05839e0daab926848d91ecb14ca5a4d4",
+      "sha256": "7e56b7f00e8351bba0a513dd9bcf59d82a0ccde82f1f0fe4ce378ccaad10025f",
       "size": 92312
     },
     {
       "path": "mods/mobs_of_mythology-neoforge-1.21.1-2.2.2.jar",
       "sha1": "6f9065389c94c272b734a7a3b92222efac72f644",
+      "sha256": "013f508a6648420fa5c10cd28989d3493fd5a8b7a25d3b6c687acc30ae71bf56",
       "size": 1096977
     },
     {
       "path": "mods/mowziesmobs-1.21.1-1.7.5.jar",
       "sha1": "f462b46d4bd3071708cebd4b06c16857ad593e22",
+      "sha256": "2b149d01e883f119104e6a65e0c387040990f351ba9361a0f14ba6643483b14e",
       "size": 35260457
     },
     {
       "path": "mods/owo-lib-neoforge-0.12.15.5-beta.1+1.21.jar",
       "sha1": "48dda11a6710591cf162bdbedf982ea21dd1f2ed",
+      "sha256": "de6ed336bd80154b7241a7b3276694befc1c94550add8bcdfe7f82e5172fd13d",
       "size": 1221583
     },
     {
       "path": "mods/princessaio-1.0.0-obf.jar",
       "sha1": "6e73a4ab7986765d287cde29e223cdd7474224e9",
+      "sha256": "7b71da6dbab3970bd1239dabd3b540c6094f7a07ea3cb7e79592235305b47d04",
       "size": 33242195
     },
     {
       "path": "mods/princessaio-assets-1.0.0.jar",
       "sha1": "6f790f06b03786cdf70ba6900624f502b27714cd",
+      "sha256": "5c26dd6972f0a0da28fb4de4b621223a96c1efa5c0c7d74ae8f32a5e11d68a4b",
       "size": 68888900
     },
     {
       "path": "mods/princessmotion-1.0.0.jar",
       "sha1": "d09a780d9bb58cc5a41c50198daf25462994f57d",
+      "sha256": "083fbf38236ca4053ed2e91141d5ab9e7904d0a9b82c3c6e33977cc98d10dd21",
       "size": 31865
     },
     {
       "path": "mods/PrincessPhysicsCore-1.0.0.jar",
       "sha1": "d7ce911433d3803c8c7de9cdd19e54916e7dfa3d",
+      "sha256": "81ce3189c87da8fe0b576dee922b85ba142ddee54c7df69ba86d78e8ce7cb0f2",
       "size": 16495
     },
     {
       "path": "mods/PuzzlesLib-v21.1.39-1.21.1-NeoForge.jar",
       "sha1": "bcc0900fbbf6d6fc5ca05039cd5725e6145225f2",
+      "sha256": "305c828c171a5b52867b56686665b525bcf286018496ece81f376806794ba914",
       "size": 1080389
     },
     {
       "path": "mods/SmartBrainLib-neoforge-1.21.1-1.16.11.jar",
       "sha1": "0310135a01eeceefbc7f1ab017498a65f3ad6836",
+      "sha256": "68036561cc5511766d54cc0deabc3fc3a5e68f9e3db2478f2574ec82b494374b",
       "size": 391053
     },
     {
       "path": "mods/sodium-neoforge-0.6.13+mc1.21.1.jar",
       "sha1": "38af70fa4dc4b2aaac636e92fdba3bedd5a025e1",
+      "sha256": "7acd7af2ef75ec883a6872c17494ead65e38025151eb08a1d60e36d34377f403",
       "size": 1162994
     },
     {
       "path": "mods/twilightforest-1.21.1-4.7.3196-universal.jar",
       "sha1": "40ca8c589a45b28f1dfd4277005236f86c150312",
+      "sha256": "32dc893b3449b72a475a40fcbbadda2b87de610dd8a46e9e89619ad9aa2ed94e",
       "size": 26580987
     },
     {
       "path": "mods/undergroundworlds-neoforge-21.1.0.jar",
       "sha1": "6c4952a3b76d722ee5d3ea6f97389c2315200bc6",
+      "sha256": "9b312bf3dbb70cd19146e1eeb28692ede3eb0f05ca5cda7bed22992a5c64f337",
       "size": 621515
     },
     {
       "path": "mods/xaerominimap-neoforge-1.21.1-26.5.0.jar",
       "sha1": "7553dddbe478d1c8c15198090217e723d27f79c4",
+      "sha256": "667105d8fdca64b27b29d8e0b88e67e7342038d3fb4edc4129bf452b601c6d20",
       "size": 2185559
     },
     {
       "path": "mods/xaeroworldmap-neoforge-1.21.1-1.46.0.jar",
       "sha1": "82b4ae6c0f2e13f02cbdc1325342909ed083fc24",
+      "sha256": "a7f059e4c48211f6d5c962e7640f5179cc1636bccc907ea77ab9e1865635cb24",
       "size": 1422680
     },
     {
       "path": "options.txt",
       "sha1": "3387f9101be4399dad46be46b3873b05aed29ed6",
+      "sha256": "1a8c539c06a8d7669812187e773b5be78579033de63b75337ae499552caf542d",
       "size": 6615
     },
     {
       "path": "princessaio/cutscene_cache/abyss_breach/abyss_breach.mp4",
       "sha1": "a9190d6b721c4a45d2c70ea4e5ea8a6d4e0a6786",
+      "sha256": "90ac436af0a38832024e52464c511a06d1696a5adb704a3daebc4a94416c0d5d",
       "size": 8468208
     },
     {
       "path": "princessvoice/discord_partner_sdk.dll",
       "sha1": "beba842200b06f87041cb59f2f112bf63d1cc91a",
+      "sha256": "9bce2e3cbe2cf31672eb1c0f94fcc18cd05522e82b8c34ae65a6b538e0561720",
       "size": 10020792
     },
     {
       "path": "princessvoice/PrincessVoice.exe",
       "sha1": "6db14a0dcc4fa3c061de61b200f66462bc3afbf3",
+      "sha256": "741c7da65e8ab11101725d14ed70a82f5e36eb30d1c649bf54e7488b9e14e13d",
       "size": 61952
     },
     {
       "path": "resourcepacks/PrincessGUI-1.0.zip",
       "sha1": "fa9035396060f860667893c3907d88fb7bc0caaa",
+      "sha256": "74e1566d65d62d5c3642b22837f233e61be073a0983c3e6f565413ea98cc102b",
       "size": 4412632
     },
     {
       "path": "servers.dat",
       "sha1": "183f225b9f8cb5b793041da20f7e1d8ae6b92585",
+      "sha256": "ae6dd1ff39fd5a1bccdbb486b9ae2ee03d437100ede8cc76367e2a5840a642d6",
       "size": 75
     },
     {
       "path": "shaderpacks/ComplementaryUnbound_r5.5.1.zip",
       "sha1": "52fdb332e6de592cceb8f85f2dc756eb78afab01",
+      "sha256": "61d133b24b6a92e46a3d7df791bb2ff163bbba10eed59df979b9bd727c24fbaf",
       "size": 456332
     },
     {
       "path": "shaderpacks/Nostalgia_v5.1.zip",
       "sha1": "c93900007773ce0314539461e26aa8faadf4aec9",
+      "sha256": "7d7211af2fac6d9b3c7fcbaad7a47f1a612450376d14383088908831c18b6cc8",
       "size": 1842205
     },
     {
       "path": "shaderpacks/PrincessToon.zip",
       "sha1": "cd4071953ce3de80d660bdb6c86613ff9451b5e8",
+      "sha256": "f34cc982b51f6aff10f7fe1ebc0b851931ec951d0cb05abfe2726411ad538649",
       "size": 237537
     }
   ]
