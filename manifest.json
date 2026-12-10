@@ -353,8 +353,8 @@
     },
     {
       "path": "mods/princessaio-1.0.0-obf.jar",
-      "sha1": "d541f48fa91332b0e1aa7ef8928bb3b541be0e28",
-      "size": 33234960
+      "sha1": "6e73a4ab7986765d287cde29e223cdd7474224e9",
+      "size": 33242195
     },
     {
       "path": "mods/princessaio-assets-1.0.0.jar",
@@ -415,6 +415,16 @@
       "path": "princessaio/cutscene_cache/abyss_breach/abyss_breach.mp4",
       "sha1": "a9190d6b721c4a45d2c70ea4e5ea8a6d4e0a6786",
       "size": 8468208
+    },
+    {
+      "path": "princessvoice/discord_partner_sdk.dll",
+      "sha1": "beba842200b06f87041cb59f2f112bf63d1cc91a",
+      "size": 10020792
+    },
+    {
+      "path": "princessvoice/PrincessVoice.exe",
+      "sha1": "6db14a0dcc4fa3c061de61b200f66462bc3afbf3",
+      "size": 61952
     },
     {
       "path": "resourcepacks/PrincessGUI-1.0.zip",
