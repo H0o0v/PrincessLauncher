@@ -317,9 +317,9 @@
     },
     {
       "path": "mods/3d_placeable_food-2.4.0-neoforge-1.21.1.jar",
-      "sha1": "512dd02aa5c4f819e667eb50cec6d6c7114bd0a7",
-      "sha256": "571f4d50f47d58143ba365b6caed5054232cf1a8a9d97ca752d10e85e1b74887",
-      "size": 4992416
+      "sha1": "f9faf55b044e09c6e86baf4db6f1dda136912c8f",
+      "sha256": "89ef09591e7efba7115048f7287dcde2fda778509ade7c8d9c536b456475d35d",
+      "size": 4962262
     },
     {
       "path": "mods/aether-1.21.1-1.5.10-neoforge.jar",
@@ -419,9 +419,9 @@
     },
     {
       "path": "mods/princessaio-1.0.0-obf.jar",
-      "sha1": "6e73a4ab7986765d287cde29e223cdd7474224e9",
-      "sha256": "7b71da6dbab3970bd1239dabd3b540c6094f7a07ea3cb7e79592235305b47d04",
-      "size": 33242195
+      "sha1": "ed662ccecc1c1f171196153ebd8fc3c090b7388b",
+      "sha256": "a61cfaa376c28fcdb98c3e331dd6bfc0c745b4c02437273d0ef35972b414e8c8",
+      "size": 33277319
     },
     {
       "path": "mods/princessaio-assets-1.0.0.jar",
