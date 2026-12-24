@@ -496,6 +496,30 @@
       "size": 8468208
     },
     {
+      "path": "princessaio/cutscene_cache/archer-ac1/archer-ac1.mp4",
+      "sha1": "f05c59d7add6f52dd6431066a60c589fbaa2097d",
+      "sha256": "96a981cb09cd8b2beb396a3a88ec4de18e6f65d772980dd15160c1edb5946243",
+      "size": 16496519
+    },
+    {
+      "path": "princessaio/cutscene_cache/mage-ac1/mage-ac1.mp4",
+      "sha1": "85a9b3e80cd5bef2d98fdd130d3a367cffa60427",
+      "sha256": "d71dffdfe33fa6c7f7924f08efe72956379efa8cfbf0f8576e7b36256eb3e45f",
+      "size": 14956218
+    },
+    {
+      "path": "princessaio/cutscene_cache/rogue-ac1/rogue-ac1.mp4",
+      "sha1": "8dbd6fbc9f3a1db32e186249a0d310cf589d0998",
+      "sha256": "ecc62a534a49f0761d27b93ed3eddd06328276cb88ebf0c05510f93b0cbf6e22",
+      "size": 13809293
+    },
+    {
+      "path": "princessaio/cutscene_cache/warrior-ac1/warrior-ac1.mp4",
+      "sha1": "1991d5458a813b2789049bb5eafe7d159c0cdacd",
+      "sha256": "dc0d1e14d778093e97d9152f1ded14e8095b7ab4dda7c3be1a306d434ed729d9",
+      "size": 14649473
+    },
+    {
       "path": "princessvoice/discord_partner_sdk.dll",
       "sha1": "beba842200b06f87041cb59f2f112bf63d1cc91a",
       "sha256": "9bce2e3cbe2cf31672eb1c0f94fcc18cd05522e82b8c34ae65a6b538e0561720",
